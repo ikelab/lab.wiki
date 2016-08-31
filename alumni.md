@@ -1,5 +1,7 @@
+### Ph.D.
 * Jung Ryoul Son
 
+### Master's degree
 * Chan-Hee Lee
 * Sin-Hwi Yun
 * Sang-Hwa Kim
